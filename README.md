@@ -5,7 +5,7 @@
 
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-146C4A.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/)
-[![Tests: 17 passing](https://img.shields.io/badge/tests-17%20passing-2E7D32.svg)](tests/test_slides.py)
+[![tests](https://github.com/ghvv-y/impeccable-slides/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ghvv-y/impeccable-slides/actions/workflows/tests.yml)
 
 > **一个独立、非官方的幻灯片改编项目。** 它站在 [Impeccable](https://github.com/pbakaus/impeccable) 的肩膀上，详见下面的[致敬](#致敬-impeccable-与-paul-bakaus)。
 
